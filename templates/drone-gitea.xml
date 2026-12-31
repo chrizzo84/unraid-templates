@@ -3,6 +3,7 @@
   <Name>Drone</Name>
   <Repository>drone/drone</Repository>
   <Registry>https://hub.docker.com/r/drone/drone</Registry>
+  <Deprecated>true</Deprecated>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
