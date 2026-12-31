@@ -9,6 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/chrizzo84/OllamaUI/issues</Support>
   <Project>https://github.com/chrizzo84/OllamaUI</Project>
+  <Deprecated>true</Deprecated>
   <Overview>OllamaUI: A Unified Experience for Local Large Language Models
 OllamaUI represents more than just a user interface; it is the integration of the core Ollama service with a clean and user-friendly graphical interface. This combination provides a seamless platform for managing and interacting with local large language models.
 With OllamaUI, you can effortlessly browse both locally installed and remote models. The interface allows for pulling new model variants with clear progress feedback and provides tools to organize your AI workflows efficiently in one central location. It is an ideal solution for anyone seeking a straightforward and effective way to utilize the power of Ollama.
